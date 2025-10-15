@@ -1,0 +1,24 @@
+meta {
+  name: crear miembro
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/api/members
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Laura Valentina Díaz",
+    "email": "laura.d@example.com",
+    "membershipNumber": "MB004",
+    "joinDate": "2025-10-14"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

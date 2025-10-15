@@ -1,0 +1,21 @@
+meta {
+  name: actualizar prestamo
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/loans/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "returnDate": "2025-10-25"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,21 @@
+meta {
+  name: actualizar miembro
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/members/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "ana.sofia.rojas.new@example.com"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

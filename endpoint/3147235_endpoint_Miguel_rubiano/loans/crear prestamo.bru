@@ -1,0 +1,23 @@
+meta {
+  name: crear prestamo
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/api/loans
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "bookId": 4,
+    "memberId": 1,
+    "loanDate": "2025-10-15"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

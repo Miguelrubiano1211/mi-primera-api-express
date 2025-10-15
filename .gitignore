@@ -1,0 +1,11 @@
+# Directorio de dependencias de Node.js
+# Esto es estándar para cualquier proyecto Node/npm/yarn/pnpm
+node_modules/
+
+# Directorios específicos de pnpm
+# pnpm crea un store global, pero en ocasiones puede haber carpetas de caché
+# o logs específicos de la instalación local. El 'node_modules/' de arriba
+# es el más importante para ignorar las dependencias enlazadas por pnpm.
+.pnpm-store/
+.pnpm-debug.log
+.pnpm-state.json

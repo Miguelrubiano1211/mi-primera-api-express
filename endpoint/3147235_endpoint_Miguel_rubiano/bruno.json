@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "3147235_endpoint_Miguel_rubiano",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
